@@ -1,36 +1,72 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>AI Weakness Detector</title>
+
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
+
 <body>
 
-    <h1>AI Weakness Detector for Aptitude</h1>
-    <p>Enter your aptitude test marks.</p>
+    <header>
+        <h1>AI Weakness Detector</h1>
+        <p>Aptitude Performance Analysis System</p>
+    </header>
 
     <div class="container">
-        <label>Number System:</label>
-        <input type="number" id="number" placeholder="Enter marks">
 
-        <label>Percentage:</label>
-        <input type="number" id="percentage" placeholder="Enter marks">
+        <h2>Enter Your Aptitude Marks</h2>
+        <p>Enter marks out of 100 for each topic.</p>
 
-        <label>Profit and Loss:</label>
-        <input type="number" id="profit" placeholder="Enter marks">
+        <form id="scoreForm">
 
-        <label>Time and Work:</label>
-        <input type="number" id="time" placeholder="Enter marks">
+            <label>Number System</label>
+            <input type="number" id="number" min="0" max="100"
+                   placeholder="Enter marks" required>
 
-        <label>Ratio and Proportion:</label>
-        <input type="number" id="ratio" placeholder="Enter marks">
+            <label>Percentage</label>
+            <input type="number" id="percentage" min="0" max="100"
+                   placeholder="Enter marks" required>
 
-        <button onclick="analyze()">Analyze</button>
+            <label>Profit and Loss</label>
+            <input type="number" id="profit" min="0" max="100"
+                   placeholder="Enter marks" required>
 
-        <h2>Result</h2>
-        <p id="result"></p>
+            <label>Time and Work</label>
+            <input type="number" id="time" min="0" max="100"
+                   placeholder="Enter marks" required>
+
+            <label>Ratio and Proportion</label>
+            <input type="number" id="ratio" min="0" max="100"
+                   placeholder="Enter marks" required>
+
+            <button type="submit">Analyze My Performance</button>
+
+        </form>
+
+        <div id="result" class="result" hidden>
+
+            <h2>Analysis Result</h2>
+
+            <h3 id="average"></h3>
+
+            <div id="topicResults"></div>
+
+            <h3>Study Recommendations</h3>
+
+            <ul id="recommendations"></ul>
+
+        </div>
+
     </div>
 
-    <script src="script.js"></script>
+    <footer>
+        <p>AI Weakness Detector for Aptitude | Smart Learning System</p>
+    </footer>
+
 </body>
 </html>
