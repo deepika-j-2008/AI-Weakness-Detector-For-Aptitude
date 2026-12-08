@@ -1,0 +1,1 @@
+# AI-Weakness-Detector-For-Aptitude
